@@ -1,0 +1,1 @@
+6faeb8836a7c2b29b021b70980d5206a96ddd3a89e2ac9c3d5196a13d83824c2  Antigems-Dev-Termux-API/releases/Antigems-Dev-Termux-API-debug.apk
